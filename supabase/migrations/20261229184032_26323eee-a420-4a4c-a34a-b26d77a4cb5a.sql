@@ -1,0 +1,1 @@
+CREATE INDEX IF NOT EXISTS pieces_preview_uploaded_by_idx ON public.pieces (preview_uploaded_by);

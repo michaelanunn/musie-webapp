@@ -1,0 +1,1 @@
+alter function public.has_role(uuid, public.app_role) security invoker;
