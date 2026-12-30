@@ -6,7 +6,6 @@ import { Input } from "@/components/ui/input";
 import { supabase } from "@/integrations/supabase/client";
 import { PianoBanner } from "@/components/PianoBanner";
 import { authReturnError, signUpErrorMessage } from "@/lib/auth-messages";
-import musieLogo from "@/assets/musie-logo.jpeg.asset.json";
 
 const copy = {
   "sign-in": {
@@ -86,7 +85,7 @@ const SignIn = ({ mode = "sign-in" }: { mode?: "sign-in" | "sign-up" }) => {
       <main className="mx-auto max-w-5xl px-6 pb-16 sm:px-10">
         <header className="flex justify-center border-b border-foreground/15 py-7">
           <Link to="/landing" aria-label="Musie landing page" className="inline-flex items-center gap-2 text-xl font-bold tracking-[-0.06em]">
-            <img src={musieLogo.url} alt="" aria-hidden="true" className="h-7 w-7 rounded-md object-cover" />
+            <img src="/favicon.png" alt="" aria-hidden="true" className="h-7 w-7 rounded-md object-cover" />
             MUSIE
           </Link>
         </header>

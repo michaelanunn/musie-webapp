@@ -2,7 +2,6 @@ import { Link } from "react-router-dom";
 import { useState } from "react";
 import { supabase } from "@/integrations/supabase/client";
 import { PianoBanner } from "@/components/PianoBanner";
-import musieLogo from "@/assets/musie-logo.jpeg.asset.json";
 
 const highlights = [
   {
@@ -38,7 +37,7 @@ const Landing = () => {
 
       <main className="mx-auto max-w-5xl px-6 pb-10 sm:px-10">
         <section className="flex flex-col items-center py-16 text-center sm:py-20">
-          <img src={musieLogo.url} alt="Musie logo" className="mb-5 h-16 w-16 rounded-2xl object-cover" />
+          <img src="/favicon.png" alt="Musie logo" className="mb-5 h-16 w-16 rounded-2xl object-cover" />
           <h1 className="text-[clamp(4rem,8vw,6rem)] font-bold leading-none tracking-[-0.06em]">
             MUSIE
           </h1>

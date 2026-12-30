@@ -22,3 +22,13 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+
+# Hidden markdown files
+hidden_original_mvp_specs.md
+hidden_project_information.md
+hidden_specs.md
+tbd.md
+hidden_IOS_changelog.md
+hidden_economics_musie.md
+

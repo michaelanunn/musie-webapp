@@ -5,7 +5,6 @@ import { ProfilePopup } from "./ProfilePopup";
 import { useStreak } from "@/hooks/use-activity";
 import { useUnreadNotifications } from "@/hooks/use-notifications";
 import { ProfileAvatar } from "./ProfileAvatar";
-import musieLogo from "@/assets/musie-logo.jpeg.asset.json";
 
 interface TopBarProps {
   showBranding?: boolean;
@@ -24,7 +23,7 @@ export const TopBar = ({ showBranding = true }: TopBarProps) => {
           
           {showBranding && (
             <div className="absolute left-1/2 -translate-x-1/2 flex items-center gap-2">
-              <img src={musieLogo.url} alt="" aria-hidden="true" className="h-7 w-7 rounded-md object-cover" />
+              <img src="/favicon.png" alt="" aria-hidden="true" className="h-7 w-7 rounded-md object-cover" />
               <h1 className="text-xl font-bold tracking-tight">MUSIE</h1>
             </div>
           )}
