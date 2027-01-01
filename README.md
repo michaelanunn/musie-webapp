@@ -2,8 +2,30 @@
 
 Social network for musicans
 
+## Webapp Version 0.0.0 Demo
 
-## Features 0.0.0
+
+## Demo 
+- Music Score selection from 1000+ public scores
+![Music Score selection from 1000+ public scores](public/demo_v_0.0.0/book_selection.png)
+
+- Landing page
+![Music Score selection from 1000+ public scores](public/demo_v_0.0.0/landing_v_0.0.0.png)
+
+- Logo source
+
+![logo](public/favicon.png)
+- Proflie page
+![Profile page](public/demo_v_0.0.0/profile_page_v_0.0.0.png)
+
+- Music explore page
+![For you page](public/demo_v_0.0.0/explore_books_page_v_0.0.0.png)
+
+- For you page
+![For you page](public/demo_v_0.0.0/foryou_v_0.0.0.png)
+
+
+## Features 0.0.0 Dec 30 2026
 
 #### Home page  
 - following and for you page. 
@@ -48,3 +70,9 @@ Share your best music performances
 See what your friends are playing
 Improve playing through practice logs
 Easily find open source music scores
+## Changelog 
+
+View the CHANGELOG.MD document
+[CHANGELOG Markdown file](CHANGELOG.md)
+
+## Credits
